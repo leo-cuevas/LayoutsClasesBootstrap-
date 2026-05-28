@@ -1,0 +1,59 @@
+
+body {
+    background-color: #235390; /* El azul oscuro de fondo */
+    font-family: sans-serif;
+    color: white;
+}
+
+.navbar {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    padding: 15px 0;
+}
+
+.logo-duo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #58cc02; /* El verde de Duolingo */
+}
+.mundo-falso {
+    font-size: 150px; /*emoji*/
+    background-color: #2b72c4;
+    width: 200px;
+    height: 200px;
+    line-height: 200px;
+    border-radius: 50%; /* Lo hace un círculo perfecto */
+    margin: 0 auto;
+}
+
+.titulo-principal {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.btn-duo {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    padding: 12px;
+    margin: 10px auto;
+    border-radius: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.boton-verde {
+    background-color: #58cc02;
+    color: white;
+    border: none;
+    border-bottom: 4px solid #46a302; /* El efecto de relieve abajo */
+}
+
+.boton-azul {
+    background-color: transparent;
+    color: #3884e2;
+    border: 2px solid #3884e2;
+    border-bottom: 4px solid #2863ab;
+}
